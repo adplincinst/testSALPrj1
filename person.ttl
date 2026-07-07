@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+
+
+<#Andrew> a schema:Person ;
+	  schema:name "Andrew" ;
+	  schema:jobTitle "Director" ;
+	  schema:telephone "(333)222-1333" .
+
+
