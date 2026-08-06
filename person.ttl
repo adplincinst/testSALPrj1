@@ -1,4 +1,5 @@
 @prefix schema: <https://schema.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 
 <Andrew> a schema:Person ;
@@ -6,4 +7,8 @@
 	  schema:jobTitle "Director" ;
 	  schema:telephone "(333)222-1333" .
 
+
+<MyDatatype> a rdfs:Datatype ;
+	rdfs:label "MyDatatype" ;
+	rdfs:comment "A custom datatype for demonstration purposes." .
 
