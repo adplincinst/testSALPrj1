@@ -3,7 +3,7 @@
 
 
 <#Andrew> a schema:Person ;
-	  schema:name "Andrew" ;
+	  schema:name "Donald","Padilla" ;
 	  schema:jobTitle "Director" ;
 	  schema:telephone "(333)222-1333" .
 
