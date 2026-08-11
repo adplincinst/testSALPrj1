@@ -1,6 +1,6 @@
 @prefix schema: <https://schema.org/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
+@prefix ssm: <salmodule://github.com/adplincinst/sample-salmodule-1> .
 
 <#Andrew> a schema:Person ;
 	  schema:name "Donald","Padilla" ;
