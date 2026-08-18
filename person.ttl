@@ -12,3 +12,5 @@
 	rdfs:label "MyDatatype" ;
 	rdfs:comment "A custom datatype for demonstration purposes." .
 
+
+
