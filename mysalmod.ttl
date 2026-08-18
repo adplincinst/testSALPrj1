@@ -1,9 +1,12 @@
 @prefix ssm: <salmodule://github.com/adplincinst/sample-salmodule-1/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <MyRefFeatureState> a ssm:GeoconnexReferenceFeatureStates ;
 	rdfs:label "My Reference Feature State Instance" ;
-	rdfs:comment "A sample instance of the salmodule:Task subclass GeoconnexReferenceFeatureStates" .
+	rdfs:comment "A sample instance of the salmodule:Task subclass GeoconnexReferenceFeatureStates" ;
+	ssm:maxRetries "1"^^xsd:integer .
+
+
 
 
